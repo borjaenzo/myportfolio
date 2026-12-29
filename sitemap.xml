@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://enzoborjas.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/business-intelligence-consulting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/business-intelligence-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/consultoria-business-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/business-intelligence-consulting/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/es/consultoria-business-intelligence/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/business-intelligence-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/consultoria-business-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/business-intelligence-consulting/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/data-engineering-consulting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/data-engineering-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/consultoria-ingenieria-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/data-engineering-consulting/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/es/consultoria-ingenieria-de-datos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/data-engineering-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/consultoria-ingenieria-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/data-engineering-consulting/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/ai-engineer-azure-ai-foundry/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/ai-engineer-azure-ai-foundry/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/ai-engineer-azure-ai-foundry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/ai-engineer-azure-ai-foundry/"/>
+  </url>
+  <url>
+    <loc>https://enzoborjas.com/es/ai-engineer-azure-ai-foundry/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enzoborjas.com/ai-engineer-azure-ai-foundry/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/ai-engineer-azure-ai-foundry/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/ai-engineer-azure-ai-foundry/"/>
+  </url>
+</urlset>

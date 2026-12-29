@@ -1,6 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enzo Borjas | Data &amp; AI Engineer, BI Consulting</title>
+    <meta name="description" content="Data Engineer and AI Engineer in Paraguay. Business intelligence and data engineering consulting with Microsoft Fabric, Azure AI Foundry and Power BI.">
+    <meta name="author" content="Enzo Borjas">
+    <link rel="canonical" href="https://enzoborjas.com/">
+    <link rel="alternate" hreflang="en" href="https://enzoborjas.com/">
+    <link rel="alternate" hreflang="es" href="https://enzoborjas.com/es/">
+    <link rel="alternate" hreflang="x-default" href="https://enzoborjas.com/">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Enzo Borjas">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_419">
+    <meta property="og:title" content="Enzo Borjas | Data &amp; AI Engineer, BI Consulting">
+    <meta property="og:description" content="Synapse to Fabric migrations, automated deployments, Power BI models and AI agents. Open to full-time roles and consulting.">
+    <meta property="og:url" content="https://enzoborjas.com/">
+    <meta property="og:image" content="https://enzoborjas.com/assets/imgs/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Enzo Borjas, Data and AI Engineer, Microsoft Fabric and Azure">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="assets/imgs/favicon.svg">
+    <link rel="icon" type="image/png" sizes="180x180" href="assets/imgs/favicon.png">
+    <link rel="apple-touch-icon" href="assets/imgs/favicon.png">
+
+    <!-- Set the theme before the first paint so the page does not flash -->
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="assets/css/main.css">
+
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -9,730 +51,407 @@
     })(window,document,'script','dataLayer','GTM-WVWN6WWJ');</script>
     <!-- End Google Tag Manager -->
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Enzo Borjas - Data Engineer specializing in Azure Cloud, Databricks, and end-to-end data solutions. Expert in data architecture, cloud computing, and business intelligence.">
-    <meta name="keywords" content="Enzo Borjas, Data Engineer, Azure Cloud, Databricks, PySpark, Data Architecture, Business Intelligence, Power BI, Data Analytics, Cloud Computing">
-    <meta name="author" content="Enzo Borjas">
-    <meta property="og:title" content="Enzo Borjas - Data Engineer | Cloud Solutions Architect">
-    <meta property="og:description" content="Professional portfolio of Enzo Borjas, a Data Engineer specializing in Azure Cloud solutions and data architecture.">
-    <meta property="og:image" content="assets/imgs/avatar.jpg">
-    <meta property="og:url" content="https://enzoborjas.com">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://enzoborjas.com">
-    
-    <title>Enzo Borjas - Data Engineer | Cloud Solutions Architect</title>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/imgs/favicon.png">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Themify Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lykmapipo/themify-icons@0.1.2/css/themify-icons.css">
-    <!-- Bootstrap + main styles -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    
-    <!-- ApexCharts -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apexcharts@3.41.0/dist/apexcharts.css">
-
-    <!-- Schema.org markup for Google+ -->
     <script type="application/ld+json">
     {
-        "@context": "http://schema.org",
-        "@type": "Person",
-        "name": "Enzo Borjas",
-        "jobTitle": "Data Engineer",
-        "image": "assets/imgs/avatar.jpg",
-        "description": "Data Engineer specializing in Azure Cloud, Databricks, and end-to-end data solutions",
-        "url": "https://enzoborjas.com",
-        "sameAs": [
-            "https://www.linkedin.com/in/enzoborjas"
-        ]
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://enzoborjas.com/",
+        "inLanguage": "en",
+        "mainEntity": {
+            "@type": "Person",
+            "@id": "https://enzoborjas.com/#enzo",
+            "name": "Enzo Borjas",
+            "jobTitle": ["Data Engineer", "AI Engineer"],
+            "description": "Data Engineer working with Microsoft Fabric, Azure and Power BI.",
+            "url": "https://enzoborjas.com/",
+            "image": "https://enzoborjas.com/assets/imgs/avatar.jpg",
+            "email": "mailto:bi.enzoborjas@gmail.com",
+            "address": { "@type": "PostalAddress", "addressLocality": "Asunción", "addressCountry": "PY" },
+            "worksFor": { "@type": "Organization", "name": "iData Global Analytics" },
+            "knowsLanguage": ["es", "en", "pt", "gn"],
+            "knowsAbout": ["Business Intelligence", "Data Engineering", "Microsoft Fabric", "Azure AI Foundry", "Azure OpenAI", "Azure AI Search", "Power BI", "Databricks", "PySpark", "Terraform", "CI/CD", "Model Context Protocol"],
+            "hasCredential": {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)",
+                "credentialCategory": "certification"
+            },
+            "sameAs": ["https://www.linkedin.com/in/enzoborjas"]
+        }
     }
     </script>
 </head>
-<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
+<body id="home">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVWN6WWJ"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <header class="header" role="banner">
-        <div class="container">
-            <ul class="social-icons pt-3" aria-label="Social Media Links">
-                <li class="social-item"><a class="social-link" href="https://www.linkedin.com/in/enzoborjas" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link" href="https://api.whatsapp.com/send?phone=595984172851" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Contact"><i class="ti-mobile" aria-hidden="true"></i></a></li>
-            </ul>  
-            <div class="header-content">
-                <h4 class="header-subtitle">Hello, I am</h4>
-                <h1 class="header-title">Enzo Borjas</h1>
-                <h6 class="header-mono">Data Engineer | Microsoft Fabric | Azure</h6>
-                <a href="https://www.linkedin.com/in/enzoborjas" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Message Enzo on LinkedIn">
-                    <i class="ti-linkedin pr-2" aria-hidden="true"></i>Message on LinkedIn
-                </a>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.99c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4V9.75Z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+        <symbol id="i-theme" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18z"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="hero-hello">Hello, I am</p>
+            <h1 class="hero-name">Enzo Borjas</h1>
+            <p class="hero-role">Data &amp; AI Engineer, Microsoft Fabric and Azure</p>
+            <p class="hero-value">I build data platforms, Power BI reports and AI agents that work with your company's data.</p>
+            <p class="hero-cert">Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</p>
+            <div class="actions">
+                <a href="https://www.linkedin.com/in/enzoborjas" target="_blank" rel="noopener" class="btn btn-primary"><svg><use href="#i-linkedin"/></svg>Message on LinkedIn</a>
+                <a href="#work" class="btn btn-ghost">See my work</a>
             </div>
+            <p class="print-only">Asunción, Paraguay (UTC-3) | bi.enzoborjas@gmail.com | linkedin.com/in/enzoborjas | enzoborjas.com</p>
         </div>
     </header>
 
-    <nav class="navbar sticky-top navbar-expand-lg navbar-light bg-white" data-spy="affix" data-offset-top="510" role="navigation">
-        <div class="container">
-            <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse mt-sm-20 navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mr-auto">
-                    <li class="nav-item">
-                        <a href="#home" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#resume" class="nav-link">Resume</a>
-                    </li>
-                </ul>
-                <ul class="navbar-nav brand">
-                    <li class="brand-txt">
-                        <h5 class="brand-title">Enzo Borjas</h5>
-                        <div class="brand-subtitle">Data Engineer</div>
-                    </li>
-                </ul>
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a href="#impact" class="nav-link">Impact</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#portfolio" class="nav-link">Portfolio</a>
-                    </li>
-                    <li class="nav-item last-item">
-                        <a href="#contact" class="nav-link">Contact</a>
-                    </li>
-                </ul>
-            </div>
+    <nav class="navbar" aria-label="Main">
+        <div class="container navbar-inner">
+            <a class="brand" href="#home">Enzo Borjas <span>Data &amp; AI Engineer</span></a>
+            <a class="lang" href="es/" hreflang="es" lang="es">Español</a>
+            <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menu"><svg><use href="#i-menu"/></svg></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
-    <div class="container-fluid">
-        <div id="about" class="row about-section">
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Who am I ?</h3>
-                <span class="line mb-5"></span>
-                <h5 class="mb-3">A Data Engineer</h5>
-                <p class="mt-20">Data Engineer focused on scalable Azure and Fabric platforms, CI/CD delivery, and analytics products that improve operational decision-making. Open to full-time roles and selected consulting engagements.</p>
-                <a href="#contact" class="btn btn-outline-danger">Work with me</a>
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Personal Info</h3>
-                <span class="line mb-5"></span>
-                <ul class="mt40 info list-unstyled">
-                    <li><span>Email</span> : bi.enzoborjas@gmail.com</li>
-                    <li><span>Phone</span> : +(595) 984 172 851</li>
-                    <li><span>Address</span> : Asunción, Paraguay</li>
-                </ul>
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">My Expertise</h3>
-                <span class="line mb-5"></span>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-cloud icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Cloud Architecture & Data Engineering</h6>
-                        <p class="subtitle">I design and implement scalable data architectures on Azure Cloud, specializing in Databricks, Fabric, and end-to-end data solutions.</p>
-                        <hr>
-                    </div>
+    <main id="main">
+        <section class="results" aria-label="Results">
+            <div class="container grid-3">
+                <div class="result">
+                    <strong>32 pipelines</strong>
+                    <p>migrated from Azure Synapse to Microsoft Fabric for Chile's no. 1 salmon producer</p>
                 </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-dashboard icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Data Analytics & Visualization</h6>
-                        <p class="subtitle">I create impactful data visualizations using modern tools like Power BI, ApexCharts, and ggplot, transforming complex data into actionable insights.</p>
-                        <hr>
-                    </div>
+                <div class="result">
+                    <strong>104 h to 5 min</strong>
+                    <p>load time at an insurer in Paraguay, for 500,000 rows, after redesigning the model and its SQL</p>
                 </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-server icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Advanced Data Processing</h6>
-                        <p class="subtitle">Expert in PySpark, Databricks, and Azure services for large-scale data processing and ETL workflows.</p>
-                    </div>
+                <div class="result">
+                    <strong>80% faster</strong>
+                    <p>data processing at the company behind Paraguay's largest private investment</p>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <section class="section reveal reveal--up section-compact" id="highlights">
-        <div class="container">
-            <h2 class="section-title text-center">How I Deliver Value</h2>
-            <p class="section-subtitle text-center">Engineering reliable data platforms and delivering measurable outcomes for internal teams and external clients.</p>
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <div class="highlight-card">
-                        <h3>Platform Engineering</h3>
-                        <p>Build and evolve Azure + Fabric data platforms with governance, reliability, and production-grade standards.</p>
-                    </div>
+        <section class="section" id="about">
+            <div class="container about">
+                <div>
+                    <h2>About me</h2>
+                    <p>I'm a data engineer based in Asunción, Paraguay. At iData Global Analytics I work on Microsoft Fabric and Azure projects for clients in energy, oil and gas, aquaculture and services.</p>
+                    <p>I started out building sales dashboards and moved toward the engineering behind them: pipelines, lakehouses, semantic models and releases. Now I also work as an AI Engineer, with Azure AI Foundry, Azure OpenAI and agents that query company data.</p>
+                    <p>I'm open to full-time Data Engineer and AI Engineer roles, and I take on business intelligence and data consulting projects directly with companies.</p>
                 </div>
-                <div class="col-md-4 mb-4">
-                    <div class="highlight-card">
-                        <h3>Automation &amp; CI/CD</h3>
-                        <p>Implement deployment automation and environment promotion flows that reduce manual work and release risk.</p>
-                    </div>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <div class="highlight-card">
-                        <h3>BI + AI Operations</h3>
-                        <p>Deliver analytics layers and AI-assisted workflows that operators and stakeholders can use in daily operations.</p>
-                    </div>
+                <dl class="card facts">
+                    <div><dt>Location</dt><dd>Asunción, Paraguay (UTC-3)</dd></div>
+                    <div><dt>Languages</dt><dd>Spanish (native), English (B2), Portuguese and Guarani (intermediate)</dd></div>
+                    <div><dt>Email</dt><dd><a href="mailto:bi.enzoborjas@gmail.com">bi.enzoborjas@gmail.com</a></dd></div>
+                    <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzoborjas" target="_blank" rel="noopener">linkedin.com/in/enzoborjas</a></dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="services">
+            <div class="container">
+                <h2>What I can help you with</h2>
+                <div class="grid-2">
+                    <article class="card">
+                        <h3>Business intelligence consulting</h3>
+                        <p>I design data models and Power BI dashboards, and I fix the ones that are slow or show numbers nobody trusts.</p>
+                        <p class="card-link"><a href="business-intelligence-consulting/">More about BI consulting</a></p>
+                    </article>
+                    <article class="card">
+                        <h3>Data engineering consulting</h3>
+                        <p>I build lakehouses and pipelines, migrate Synapse to Microsoft Fabric and automate deployments in Azure DevOps.</p>
+                        <p class="card-link"><a href="data-engineering-consulting/">More about data engineering</a></p>
+                    </article>
+                    <article class="card">
+                        <h3>AI engineering with Azure AI Foundry</h3>
+                        <p>I connect agents to your data and documents, with permissions, evidence for each answer and checks in code.</p>
+                        <p class="card-link"><a href="ai-engineer-azure-ai-foundry/">More about AI engineering</a></p>
+                    </article>
+                    <article class="card">
+                        <h3>Microsoft Fabric training</h3>
+                        <p>Practical sessions for teams that are starting with Fabric, with exercises in a real workspace.</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section reveal reveal--up" id="resume">
-        <div class="container">
-            <h2 class="section-title mb-4 text-center">Experience Snapshot</h2>
-            <div class="row">
-                <div class="col-12 mb-4">
-                    <div class="resume-item p-4">
-                        <h3 class="font-weight-bold mb-3">Expertise</h3>
-                        <div class="mb-4">
-                            <h4><strong>Data Engineer | Data Platform &amp; AI Engineering</strong></h4>
-                            <p class="text-muted mb-1"><strong>iData Global Analytics</strong> | May 2024 - Present</p>
-                            <p class="small">At iData, I led and contributed to data engineering initiatives across Microsoft Fabric and Azure, combining platform architecture, automation, industrial analytics, and ongoing enterprise support.</p>
-
-                            <div class="mt-3">
-                                <h5 class="mb-2 resume-subtitle">Multi-Client CI/CD Architecture (Neosoft)</h5>
-                                <ul class="small">
-                                    <li>Co-designed a multi-tenant deployment architecture with strict Azure subscription isolation per client.</li>
-                                    <li>Built centralized orchestration in Azure DevOps (YAML), including secure fan-out deployments and environment promotion (Dev/QA/Prod).</li>
-                                    <li>Automated Microsoft Fabric deployments through official APIs and integrated per-subscription secrets with Azure Key Vault.</li>
-                                    <li>Implemented post-deployment smoke tests and release controls across multiple repositories (data platform, backend, frontend).</li>
-                                </ul>
-                            </div>
-
-                            <div class="mt-3">
-                                <h5 class="mb-2 resume-subtitle">Industrial Asset Monitoring PoC (SierraCol Energy)</h5>
-                                <ul class="small">
-                                    <li>Designed a full Medallion architecture (Bronze-Silver-Gold) in Fabric for near real-time industrial sensor simulation.</li>
-                                    <li>Implemented anomaly detection logic using moving average, standard deviation, and z-score.</li>
-                                    <li>Delivered Power BI Direct Lake operational dashboards with Auto Page Refresh, Fabric Activator alerts, and Teams integration.</li>
-                                    <li>Connected an AI Agent to the Lakehouse so operators could query operational context and act faster.</li>
-                                </ul>
-                            </div>
-
-                            <div class="mt-3">
-                                <h5 class="mb-2 resume-subtitle">XM Support, Data Engineering, and Architecture Alignment</h5>
-                                <ul class="small">
-                                    <li>Maintained and evolved analytical assets and dashboards for business-critical KPI tracking.</li>
-                                    <li>Optimized pipelines and semantic models with data quality controls and standardized design practices.</li>
-                                    <li>Worked closely with XM architecture teams to align implementation with enterprise data patterns.</li>
-                                </ul>
-                            </div>
-
-                            <div class="mt-3">
-                                <h5 class="mb-2 resume-subtitle">Pipeline Migration (Aqua Chile)</h5>
-                                <ul class="small">
-                                    <li>Migrated 32 pipelines from Microsoft Synapse Analytics to Microsoft Fabric, preserving business logic and operational continuity.</li>
-                                    <li>Validated migrated workloads functionally and technically, including post-migration data quality checks and documentation.</li>
-                                </ul>
-                            </div>
-
-                            <div class="mt-3">
-                                <h5 class="mb-2 resume-subtitle">MCP Agent Automation (Personal R&amp;D)</h5>
-                                <ul class="small">
-                                    <li>Use MCP (Model Context Protocol) agents integrated with OpenCode and Claude Code to maintain, develop, and document Power BI semantic models.</li>
-                                    <li>Automate semantic model tasks including measure creation (DAX), relationship management, model context handling, and debugging workflows.</li>
-                                    <li>Build wrappers and tool adapters that connect model metadata, business rules, and prompts into reliable agent-driven execution.</li>
-                                    <li>Use AI-assisted flows daily to speed up implementation cycles, troubleshooting, and technical documentation quality.</li>
-                                    <li>Created an agent that automates the generation of Power BI interfaces and custom SVG backgrounds to accelerate dashboard design consistency.</li>
-                                </ul>
-                            </div>
-
-                            <p class="small mb-2"><strong>Key outcomes:</strong></p>
-                            <ul class="small">
-                                <li>Faster semantic model delivery through automated measure, relationship, and validation workflows.</li>
-                                <li>Reduced manual debugging effort by systematizing model checks and context-aware diagnostics.</li>
-                                <li>More consistent documentation and governance across evolving Power BI semantic models.</li>
-                            </ul>
-                            <p class="small mb-0"><strong>Core stack:</strong> Microsoft Fabric, Azure DevOps (YAML), Azure Key Vault, Delta Lake, Lakehouse, Notebooks, Direct Lake, Power BI Semantic Models, DAX, Fabric Activator, Fabric APIs, Synapse Analytics, MCP, AI Agents, Wrappers/Tool Adapters.</p>
-                        </div>
-                        <div class="mb-4">
-                            <h4><strong>Data Engineer & BI Specialist</strong></h4>
-                            <p class="text-muted mb-1"><strong>Paracel</strong> | August 2023 - April 2024</p>
-                            <p class="small">Led the design and implementation of a modern data architecture based on Azure Cloud and Databricks. Key achievements:
-                            <ul class="small">
-                                <li>Architected and implemented a cloud-based data platform using Azure services and Databricks.</li>
-                                <li>Developed end-to-end data pipelines for forestry and operational analytics.</li>
-                                <li>Created interactive dashboards integrating multiple data sources using Power BI and SAP Analytics Cloud.</li>
-                                <li>Optimized data workflows reducing processing time by 80%.</li>
-                                <li>Collaborated with IT teams to ensure robust security and governance standards.</li>
-                            </ul></p>
-                        </div>
-                        <div class="mb-4">
-                            <h4><strong>Business Intelligence Consultant</strong></h4>
-                            <p class="text-muted mb-1"><strong>Familiar Seguros S.A.</strong> | March 2024 - Present</p>
-                            <p class="small">Working on the income statement, technical cube, financial cube, and commercial cube. Key achievements include: SQL Query Optimization, Update Automation, Cloud Budget Integration, Gateway Configuration, Review of DAX Formulas, and Staff Training.</p>
-                        </div>
-                        <div class="mb-4">
-                            <h4><strong>Business Intelligence Analyst</strong></h4>
-                            <p class="text-muted mb-1"><strong>SYSNEO & Universidad Central del Paraguay</strong> | August 2023 - August 2024</p>
-                            <p class="small">Led a competitiveness analysis using Revalida data in Brazil, applying web scraping techniques to collect government information. Conducted comparisons between UCP and other universities to evaluate institutional performance. Implemented a centralized reporting system in Power BI Service. Designed commercial dashboards for monitoring enrollments, grades, attendance, and delinquency.</p>
-                        </div>
-                        <div>
-                            <h4><strong>Data Analyst</strong></h4>
-                            <p class="text-muted mb-1"><strong>Interpan</strong> | September 2022 - July 2023</p>
-                            <p class="small">Transitioned from intern to Data Analyst. Led creation of sales reports (MSSQL database) in Power BI. Designed sales dashboards with detailed rankings and customizable filters, contributing to resource optimization. Conducted customer census for deep descriptive analysis of logistical behavior, identifying key patterns.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-6 mb-4">
-                    <div class="resume-item p-4">
-                        <h3 class="font-weight-bold mb-3">Technical Skills</h3>
-                        <ul class="list-unstyled">
-                            <li class="mb-2"><p class="mb-1">Azure Cloud & Databricks <span class="float-right text-muted">95%</span></p><div class="progress" style="height: 5px;"><div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div></div></li>
-                            <li class="mb-2"><p class="mb-1">PySpark & Data Engineering <span class="float-right text-muted">90%</span></p><div class="progress" style="height: 5px;"><div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div></li>
-                            <li class="mb-2"><p class="mb-1">Power BI & Data Visualization <span class="float-right text-muted">95%</span></p><div class="progress" style="height: 5px;"><div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div></div></li>
-                            <li class="mb-2"><p class="mb-1">SQL & Database Design <span class="float-right text-muted">90%</span></p><div class="progress" style="height: 5px;"><div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div></li>
-                            <li class="mb-2"><p class="mb-1">Data Architecture <span class="float-right text-muted">85%</span></p><div class="progress" style="height: 5px;"><div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div></li>
-                            <li class="mb-2"><p class="mb-1">AI Agents, MCP & Wrappers <span class="float-right text-muted">90%</span></p><div class="progress" style="height: 5px;"><div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div></li>
-                        </ul>
-                    </div>
+        <section class="section" id="work">
+            <div class="container">
+                <h2>Selected work</h2>
+                <div class="grid-2">
+                    <article class="card work">
+                        <p class="client">Colombia's largest family benefit fund by members</p>
+                        <h3>Calls evaluated with AI and checked with rules</h3>
+                        <p>I rebuilt the agent that transcribes calls and evaluates them with Azure OpenAI. I also built the review console and the validation rules, cross-checked the data against SAP HANA and created the Power BI report.</p>
+                        <ul class="tags"><li>Azure AI Foundry</li><li>Azure OpenAI</li><li>AI Speech</li><li>SAP HANA</li><li>Power BI</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">Infrastructure finance institution, Colombia</p>
+                        <h3>The base for a project management agent</h3>
+                        <p>I wrote the Terraform for the agent's environments: Azure AI Foundry project, AI Search index, Azure Functions, managed identities and private endpoints.</p>
+                        <ul class="tags"><li>Azure AI Foundry</li><li>AI Search</li><li>Terraform</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">Chile's no. 1 salmon producer</p>
+                        <h3>32 pipelines from Synapse to Fabric</h3>
+                        <p>I analyzed the existing pipelines, rebuilt their logic with native Fabric components and validated the results with data quality checks. Operations continued throughout the migration.</p>
+                        <ul class="tags"><li>Synapse</li><li>Microsoft Fabric</li><li>Data quality</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">Multi-client platform</p>
+                        <h3>One repository, many isolated clients</h3>
+                        <p>Each client has its own Azure subscription, storage and secrets. I co-designed the CI/CD that releases changes to all of them from a central repository, with smoke tests after every deployment.</p>
+                        <ul class="tags"><li>Azure DevOps</li><li>Fabric APIs</li><li>Key Vault</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">Colombia's largest independent oil producer, proof of concept</p>
+                        <h3>Asset monitoring that operators can question</h3>
+                        <p>Using simulated sensor data, I built anomaly detection, live dashboards and Teams alerts. Any operator could ask an AI agent about the state of the equipment to guide their work.</p>
+                        <ul class="tags"><li>Lakehouse</li><li>Direct Lake</li><li>Fabric Activator</li><li>AI agent</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">My own tooling</p>
+                        <h3>Agents that build Power BI with me</h3>
+                        <p>Through MCP (Model Context Protocol), OpenCode and Claude Code work directly on semantic models: measures, relationships, debugging and documentation. Another agent I created generates report interfaces and backgrounds in SVG.</p>
+                        <ul class="tags"><li>MCP</li><li>Claude Code</li><li>OpenCode</li><li>DAX</li></ul>
+                    </article>
                 </div>
 
-                <div class="col-lg-6 mb-4">
-                    <div class="resume-item p-4">
-                        <h3 class="font-weight-bold mb-3">Languages</h3>
-                        <div class="languages-grid">
-                            <div class="language-card">
-                                <div class="language-icon">
-                                    <i class="ti-world"></i>
-                                </div>
-                                <h4>Spanish</h4>
-                                <span class="language-level native">Native</span>
-                            </div>
-                            <div class="language-card">
-                                <div class="language-icon">
-                                    <i class="ti-world"></i>
-                                </div>
-                                <h4>English</h4>
-                                <span class="language-level advanced">B2 Level</span>
-                            </div>
-                            <div class="language-card">
-                                <div class="language-icon">
-                                    <i class="ti-world"></i>
-                                </div>
-                                <h4>Portuguese</h4>
-                                <span class="language-level intermediate">Intermediate</span>
-                            </div>
-                            <div class="language-card">
-                                <div class="language-icon">
-                                    <i class="ti-world"></i>
-                                </div>
-                                <h4>Guarani</h4>
-                                <span class="language-level intermediate">Intermediate</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-             <div class="text-center mt-5">
-                <a href="#contact" class="btn btn-primary btn-lg">Open to Full-Time Roles and Consulting Projects <i class="ti-angle-double-right ml-2"></i> Contact Me</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="section reveal reveal--up" id="impact">
-        <div class="container">
-            <h2 class="section-title text-center">Transforming Data into Value</h2>
-            <p class="section-subtitle text-center">From Manual Reports to Real-Time Insights</p>
-
-            <div class="row mb-5">
-                <div class="col-lg-4 mb-4">
-                    <div class="impact-card">
-                        <div class="impact-header">
-                            <i class="ti-time impact-icon"></i>
-                            <h3>Before</h3>
-                        </div>
-                        <ul class="impact-list">
-                            <li><i class="ti-close text-danger"></i> 5 analysts working on reports</li>
-                            <li><i class="ti-close text-danger"></i> 40+ hours monthly in manual work</li>
-                            <li><i class="ti-close text-danger"></i> Outdated information</li>
-                            <li><i class="ti-close text-danger"></i> Error-prone process</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4">
-                    <div class="impact-card impact-card-highlight">
-                        <div class="impact-header">
-                            <i class="ti-pulse impact-icon"></i>
-                            <h3>Transformation</h3>
-                        </div>
-                        <div class="impact-metrics">
-                            <div class="metric">
-                                <span class="metric-value">1,920+</span>
-                                <span class="metric-label">Hours Saved Yearly</span>
-                            </div>
-                            <div class="metric">
-                                <span class="metric-value">90%</span>
-                                <span class="metric-label">Process Optimization</span>
-                            </div>
-                            <div class="metric">
-                                <span class="metric-value">100%</span>
-                                <span class="metric-label">Data Accuracy</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4">
-                    <div class="impact-card">
-                        <div class="impact-header">
-                            <i class="ti-check-box impact-icon"></i>
-                            <h3>After</h3>
-                        </div>
-                        <ul class="impact-list">
-                            <li><i class="ti-check text-success"></i> Fully automated reporting</li>
-                            <li><i class="ti-check text-success"></i> Real-time updates</li>
-                            <li><i class="ti-check text-success"></i> Zero manual hours</li>
-                            <li><i class="ti-check text-success"></i> 99.9% accuracy</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-12 mb-5">
-                    <div class="impact-chart-card">
-                        <h4 class="text-center mb-4">Efficiency Transformation Over Time</h4>
-                        <div id="transformationChart"></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row impact-stats">
-                <div class="col-md-4 mb-4">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="ti-timer"></i>
-                        </div>
-                        <h4>From Days to Minutes</h4>
-                        <p>Report generation time reduced by 99%</p>
-                    </div>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="ti-dashboard"></i>
-                        </div>
-                        <h4>Real-Time Decisions</h4>
-                        <p>Instant access to critical insights</p>
-                    </div>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="ti-money"></i>
-                        </div>
-                        <h4>Resource Optimization</h4>
-                        <p>90% reduction in operational costs</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="section reveal reveal--up" id="portfolio">
-        <div class="container">
-            <h2 class="section-title text-center">My Portfolio</h2>
-            <p class="section-subtitle text-center mb-5">A show case of my side projects on Power BI </p>
-            <div class="row">
-                <div class="col-lg-12 mb-5 portfolio-item-fullwidth">
-                    <h4 class="text-center mb-3 portfolio-title">
-                        <span class="highlight">Dashboard</span> de 
-                        <span class="accent">Desempeño Financiero</span> de 
-                        <span class="highlight">Empresas</span> del Paraguay
-                    </h4>
-                    <div class="iframe-container embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" title="Desempeño Financiero Empresas de el Paraguay" src="https://app.powerbi.com/view?r=eyJrIjoiZjZlN2VmOWQtMDkyZi00OTk5LWFlYjQtMDU0N2JjZGU2NmQ2IiwidCI6ImYxYWUyMmQxLWM0ZjItNGViOS1hYmM2LWY4NTI0ZDg4Mzc3YyIsImMiOjl9" frameborder="0" allowFullScreen="true"></iframe>
-                    </div>
-                </div>
-                <div class="col-lg-12 mb-5 portfolio-item-fullwidth">
-                    <h4 class="text-center mb-3 portfolio-title">
-                        <span class="highlight">Análisis</span> de 
-                        <span class="accent">Ventas</span> 
-                        <span class="highlight">Netas</span>
-                    </h4>
-                    <div class="iframe-container embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" title="Análisis de Ventas Netas" src="https://app.powerbi.com/view?r=eyJrIjoiMzNlOTc1MDctZmU1Yy00ZTExLTg0MWEtM2NlY2QxMGEyYzQwIiwidCI6ImYxYWUyMmQxLWM0ZjItNGViOS1hYmM2LWY4NTI0ZDg4Mzc3YyIsImMiOjl9" frameborder="0" allowFullScreen="true"></iframe>
-                    </div>
-                </div>
-                <div class="col-lg-12 mb-5 portfolio-item-fullwidth">
-                    <h4 class="text-center mb-3 portfolio-title">
-                        Proyecto <span class="highlight">Smart</span> 
-                        <span class="accent">Mart</span>
-                    </h4>
-                    <div class="iframe-container embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" title="Dash personal" src="https://app.powerbi.com/view?r=eyJrIjoiM2RiYTBkYmMtYjliMC00NjE0LTgwYTAtZDJjOTk2ZjhlMTY1IiwidCI6ImYxYWUyMmQxLWM0ZjItNGViOS1hYmM2LWY4NTI0ZDg4Mzc3YyIsImMiOjl9" frameborder="0" allowFullScreen="true"></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <h2 class="section-title text-center">Get in Touch</h2>
-            <p class="section-subtitle text-center">I'm available for freelance projects and job opportunities. Feel free to contact me directly.</p>
-            
-            <div class="contact-main-buttons">
-                <a href="https://api.whatsapp.com/send?phone=595984172851" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
-                    <i class="ti-mobile"></i>
-                    Chat on WhatsApp
-                </a>
-                <a href="mailto:bi.enzoborjas@gmail.com" class="btn btn-email">
-                    <i class="ti-email"></i>
-                    Send an Email
-                </a>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <i class="ti-briefcase contact-icon"></i>
-                    <h3 class="contact-title">Discuss BI Project</h3>
-                    <p class="contact-text">Let's talk about your business intelligence needs and how I can help.</p>
-                    <a href="https://api.whatsapp.com/send?phone=595984172851" class="contact-link" target="_blank" rel="noopener noreferrer">
-                        Start Discussion <i class="ti-arrow-right"></i>
+                <h3 class="subhead">Power BI samples</h3>
+                <p class="lead">Interactive side projects, in Spanish. Each one opens in Power BI.</p>
+                <div class="grid-3">
+                    <a class="card sample" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiNWY3YmFiYjMtOGJhYi00YjA1LTlmNjgtYjM0MmRjMjM3MTMwIiwidCI6IjM3MWFiMjNkLTg4NGMtNDBiZC1iNGQ2LTM2YmMzNDcwZWY2MiIsImMiOjR9">
+                        <img src="assets/imgs/dealership-sales.jpg" width="800" height="450" loading="lazy" alt="Car dealership sales dashboard with monthly revenue, brands and top-selling models">
+                        <span>Car dealership sales, pilot project with fictional data</span>
                     </a>
-                </div>
-
-                <div class="contact-card">
-                    <i class="ti-stats-up contact-icon"></i>
-                    <h3 class="contact-title">Data Needs</h3>
-                    <p class="contact-text">Need help with data analysis, visualization, or ETL processes?</p>
-                    <a href="mailto:bi.enzoborjas@gmail.com" class="contact-link">
-                        Send Requirements <i class="ti-arrow-right"></i>
+                    <a class="card sample" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiZjZlN2VmOWQtMDkyZi00OTk5LWFlYjQtMDU0N2JjZGU2NmQ2IiwidCI6ImYxYWUyMmQxLWM0ZjItNGViOS1hYmM2LWY4NTI0ZDg4Mzc3YyIsImMiOjl9">
+                        <img src="assets/imgs/financial-performance.jpg" width="800" height="450" loading="lazy" alt="Dashboard with revenue, profit, margin and net worth of Paraguayan companies">
+                        <span>Financial performance of Paraguayan companies</span>
                     </a>
-                </div>
-
-                <div class="contact-card">
-                    <i class="ti-money contact-icon"></i>
-                    <h3 class="contact-title">Request a Quote</h3>
-                    <p class="contact-text">Get a detailed quote for your project or consulting needs.</p>
-                    <a href="https://api.whatsapp.com/send?phone=595984172851" class="contact-link" target="_blank" rel="noopener noreferrer">
-                        Get Quote <i class="ti-arrow-right"></i>
-                    </a>
-                </div>
-
-                <div class="contact-card">
-                    <i class="ti-calendar contact-icon"></i>
-                    <h3 class="contact-title">Schedule Meeting</h3>
-                    <p class="contact-text">Book a time to discuss your project in detail.</p>
-                    <a href="mailto:bi.enzoborjas@gmail.com?subject=Meeting Request" class="contact-link">
-                        Book Time <i class="ti-arrow-right"></i>
+                    <a class="card sample" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiM2RiYTBkYmMtYjliMC00NjE0LTgwYTAtZDJjOTk2ZjhlMTY1IiwidCI6ImYxYWUyMmQxLWM0ZjItNGViOS1hYmM2LWY4NTI0ZDg4Mzc3YyIsImMiOjl9">
+                        <img src="assets/imgs/smart-mart.jpg" width="800" height="450" loading="lazy" alt="Main menu of the Smart Mart dashboards: performance, geographic ranking and details">
+                        <span>Smart Mart retail dashboards</span>
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer class="text-center mt-5 py-4 border-top border-secondary">
-        <p class="small mb-1"><a href="#" onclick="window.print(); return false;">Download CV (PDF)</a></p>
-        <p class="small text-muted mb-0">&copy; <script>document.write(new Date().getFullYear())</script> Enzo Borjas. All rights reserved.</p>
-        <p class="small text-muted mb-0">Inspired bymeyawo <a href="https://themewagon.com/themes/meyawo-free-responsive-html5-personal-portfolio-website-template/" target="_blank" rel="nofollow">Meyawo Theme</a>. Special Thanks to DC.</p>
+        <section class="section section-alt" id="software">
+            <div class="container">
+                <h2>Private software</h2>
+                <p class="lead lead-top">When the tool I need does not exist, I build it, whether it runs on a phone, a PC or a TV. These projects are not public. I use them every day to work better.</p>
+                <div class="deck">
+                    <figure class="deck-video">
+                        <video controls playsinline preload="none" width="720" height="1280" poster="assets/deck/poster.jpg" aria-label="Deck in 45 seconds, in Spanish">
+                            <source src="assets/deck/deck.mp4" type="video/mp4">
+                        </video>
+                        <figcaption>Deck in 45 seconds, in Spanish</figcaption>
+                    </figure>
+                    <div class="deck-text">
+                        <p class="client">Private project</p>
+                        <h3>Deck, my AI agents on my phone</h3>
+                        <p>My agents work on my PC and I am not always there. With Deck I see what each one is doing, answer its questions, review the changes and open the page it is building, from anywhere.</p>
+                        <p>I designed and built it for Android and iPhone, on top of OpenChamber and its encrypted connection. It sends notifications, and on Android I can reply without opening the app.</p>
+                        <ul class="tags"><li>TypeScript</li><li>Preact</li><li>Android</li><li>iPhone web app</li><li>AI agents</li></ul>
+                        <div class="slides" tabindex="0" role="region" aria-label="Deck screens">
+                            <img src="assets/deck/1.webp" width="720" height="900" loading="lazy" alt="Deck cover: my AI agents, from my phone">
+                            <img src="assets/deck/2.webp" width="720" height="900" loading="lazy" alt="Agents screen: who needs an answer and who is working">
+                            <img src="assets/deck/3.webp" width="720" height="900" loading="lazy" alt="Chat with an agent about a store redesign">
+                            <img src="assets/deck/4.webp" width="720" height="900" loading="lazy" alt="Screenshot of the page sent to the agent with a change request">
+                            <img src="assets/deck/5.webp" width="720" height="900" loading="lazy" alt="List of sessions grouped by project">
+                            <img src="assets/deck/6.webp" width="720" height="900" loading="lazy" alt="Apps running on the PC, opened from the phone">
+                            <img src="assets/deck/7.webp" width="720" height="900" loading="lazy" alt="Remaining usage of each AI provider">
+                        </div>
+                        <div class="slides-nav">
+                            <button type="button" data-dir="-1" aria-label="Previous screens">&#8592;</button>
+                            <button type="button" data-dir="1" aria-label="Next screens">&#8594;</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid-3">
+                    <article class="card work">
+                        <p class="client">Smart TV</p>
+                        <h3>A new home screen for an old TV</h3>
+                        <p>I built my own launcher for an LG TV whose browser dates from 2014: apps, live TV and HDMI inputs, all with the remote. I also adapted an open-source launcher to an Android TV.</p>
+                        <ul class="tags"><li>JavaScript</li><li>webOS</li><li>Android TV</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">Phone and PC</p>
+                        <h3>A control panel for my computer</h3>
+                        <p>From my phone I control the music, react in Teams meetings and check the processor, memory and processes live.</p>
+                        <ul class="tags"><li>Web app</li><li>Android</li><li>Windows</li></ul>
+                    </article>
+                    <article class="card work">
+                        <p class="client">Framework</p>
+                        <h3>Specialized agents for each stage</h3>
+                        <p>My BI framework goes from the client brief to the finished Power BI report. Agents generate the model and the pages in code, and automatic checks look for errors before I review the result.</p>
+                        <ul class="tags"><li>Python</li><li>TMDL</li><li>PBIR</li><li>AI agents</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="container">
+                <h2>Experience</h2>
+
+                <article class="card job">
+                    <h3>Data Engineer, Data Platform &amp; AI</h3>
+                    <p class="job-meta"><strong>iData Global Analytics</strong> | May 2025 - Present</p>
+                    <p>Data platforms, AI solutions and deployment automation on Microsoft Fabric and Azure, for several enterprise clients.</p>
+
+                    <h4>AI agent for call quality (Colombia's largest family benefit fund by members)</h4>
+                    <ul>
+                        <li>Rebuilt the AI agent on Azure AI Foundry, which transcribes calls with AI Speech and evaluates 12 criteria with Azure OpenAI, with evidence for each one.</li>
+                        <li>Built a review console and validation rules in Python, and cross-checked the extracted data against SAP HANA.</li>
+                        <li>Created a seven-page Power BI report with drill-through to each call and a comparison between AI and human reviews.</li>
+                    </ul>
+
+                    <h4>Project management agent (infrastructure finance institution, Colombia)</h4>
+                    <ul>
+                        <li>Wrote the Terraform for the Azure AI Foundry project, AI Search index, Azure Functions, identities, permissions and private endpoints, for Dev, QA and Prod.</li>
+                        <li>Prototyped the document ingestion with Azure Functions and Document Intelligence.</li>
+                    </ul>
+
+                    <h4>Multi-client CI/CD architecture</h4>
+                    <ul>
+                        <li>Co-designed a multi-tenant deployment architecture with each client isolated in its own Azure subscription.</li>
+                        <li>Built the central orchestration in Azure DevOps (YAML), with fan-out deployments and promotion across Dev, QA and Prod.</li>
+                        <li>Automated Microsoft Fabric deployments through its official APIs, with secrets in a Key Vault per subscription.</li>
+                        <li>Added post-deployment smoke tests and release controls across the data platform, backend and frontend repositories.</li>
+                    </ul>
+
+                    <h4>Industrial asset monitoring, proof of concept (Colombia's largest independent oil producer)</h4>
+                    <ul>
+                        <li>Designed a Medallion architecture (Bronze, Silver, Gold) in Fabric, fed by simulated near real-time sensor data.</li>
+                        <li>Implemented anomaly detection with moving average, standard deviation and z-score.</li>
+                        <li>Delivered Power BI dashboards on Direct Lake with automatic refresh, and Fabric Activator alerts in Microsoft Teams.</li>
+                        <li>Connected an AI agent to the Lakehouse so any operator could query the data in their daily work.</li>
+                        <li>Prepared the architecture to take real industrial data from Cognite Data Fusion.</li>
+                    </ul>
+
+                    <h4>Pipeline migration (Chile's no. 1 salmon producer)</h4>
+                    <ul>
+                        <li>Migrated 32 pipelines from Azure Synapse Analytics to Microsoft Fabric, preserving business logic and operational continuity.</li>
+                        <li>Validated the migrated workloads functionally and technically, with data quality checks and documentation.</li>
+                    </ul>
+
+                    <h4>Data engineering and support (key company in Colombia's power sector)</h4>
+                    <ul>
+                        <li>Maintained and extended dashboards that track critical business KPIs.</li>
+                        <li>Optimized pipelines and semantic models, and introduced data quality processes.</li>
+                        <li>Defined standard data patterns together with the client's architecture team.</li>
+                    </ul>
+
+                    <h4>AI agents for Power BI (personal R&amp;D)</h4>
+                    <ul>
+                        <li>Use MCP with OpenCode and Claude Code to develop, maintain and document Power BI semantic models.</li>
+                        <li>Automate DAX measures, relationships, model context and debugging.</li>
+                        <li>Build wrappers and tool adapters that give agents the model metadata and business rules they need.</li>
+                        <li>Created an agent that generates Power BI interfaces and custom SVG backgrounds, so dashboards keep a consistent design.</li>
+                        <li>Deliver semantic models faster, with less manual debugging and more consistent documentation.</li>
+                        <li>Built a BI framework with specialized agents that generates Power BI models and reports in code and checks them automatically.</li>
+                        <li>Developed Deck, a private app for Android and iPhone to supervise AI agents remotely, and other apps for PC and Smart TV.</li>
+                    </ul>
+                </article>
+
+                <article class="card job">
+                    <h3>Data Engineer &amp; BI Specialist</h3>
+                    <p class="job-meta"><strong>Paracel</strong> | August 2024 - April 2025</p>
+                    <ul>
+                        <li>Designed and implemented a cloud data platform with Azure and Databricks.</li>
+                        <li>Developed end-to-end pipelines for forestry and operational analytics, and cut processing time by 80%.</li>
+                        <li>Built dashboards in Power BI and SAP Analytics Cloud covering costs, planted areas and productivity.</li>
+                        <li>Worked with IT on security and data governance.</li>
+                    </ul>
+                </article>
+
+                <article class="card job">
+                    <h3>Business Intelligence Consultant</h3>
+                    <p class="job-meta"><strong>Familiar Seguros S.A.</strong> | February 2024 - February 2025</p>
+                    <ul>
+                        <li>Redesigned the data model and SQL queries, reducing load time from 104 hours to under 5 minutes for 500,000 rows.</li>
+                        <li>Worked on the income statement and on the technical, financial and commercial cubes.</li>
+                        <li>Automated data refreshes and report generation with Power Automate.</li>
+                        <li>Reviewed and corrected the DAX behind the management dashboard, and connected cloud budgets to it.</li>
+                        <li>Configured the gateway to the database and trained key staff.</li>
+                    </ul>
+                </article>
+
+                <article class="card job">
+                    <h3>Business Intelligence Analyst</h3>
+                    <p class="job-meta"><strong>SYSNEO &amp; Universidad Central del Paraguay</strong> | August 2023 - August 2024</p>
+                    <ul>
+                        <li>Collected public data on Brazil's Revalida exam with web scraping, to compare the university's results with other institutions.</li>
+                        <li>Set up centralized reporting in Power BI Service.</li>
+                        <li>Designed dashboards for enrollment, grades, attendance and overdue payments.</li>
+                    </ul>
+                </article>
+
+                <article class="card job">
+                    <h3>Data Analyst</h3>
+                    <p class="job-meta"><strong>Interpan</strong> | October 2022 - July 2023</p>
+                    <ul>
+                        <li>Joined as an intern and became the company's Data Analyst.</li>
+                        <li>Built Power BI sales reports and rankings on SQL Server.</li>
+                        <li>Ran a customer census to identify delivery and logistics patterns.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <h2>Skills and certification</h2>
+                <dl class="card skills">
+                    <div><dt>Certification</dt><dd>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</dd></div>
+                    <div><dt>Data platform</dt><dd>Microsoft Fabric, Azure, Databricks, Synapse Analytics, Lakehouse, Delta Lake, Data Factory, SAP HANA</dd></div>
+                    <div><dt>Code and modeling</dt><dd>Python, PySpark, SQL, DAX, semantic models, Medallion architecture</dd></div>
+                    <div><dt>BI</dt><dd>Power BI, Direct Lake, TMDL, Deneb, row-level security, OneLake catalog, SAP Analytics Cloud, Power Automate</dd></div>
+                    <div><dt>Delivery</dt><dd>Azure DevOps (YAML), Terraform, Azure Functions, Git, Key Vault, Fabric APIs, Fabric Activator</dd></div>
+                    <div><dt>AI</dt><dd>Azure AI Foundry, Azure OpenAI, AI Search, AI Speech, Document Intelligence, MCP, AI agents, Claude Code, OpenCode</dd></div>
+                    <div><dt>Software</dt><dd>TypeScript, JavaScript, Android, web apps, Smart TV (webOS)</dd></div>
+                    <div class="print-only"><dt>Languages</dt><dd>Spanish (native), English (B2), Portuguese and Guarani (intermediate)</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <h2>Let's talk</h2>
+                <div class="card contact">
+                    <p>I'm open to full-time Data Engineer and AI Engineer roles, and to consulting projects. Tell me what you're building, what isn't working or what you need solved. You can write to me in English or Spanish.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.linkedin.com/in/enzoborjas"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
+                        <a class="btn btn-outline" href="mailto:bi.enzoborjas@gmail.com"><svg><use href="#i-mail"/></svg>Email</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Enzo-Borjas-CV.pdf is this page printed with the print styles in main.css. Regenerate it after editing the content:
+         chrome --headless --no-pdf-header-footer --print-to-pdf=Enzo-Borjas-CV.pdf http://localhost:8000/ -->
+    <footer class="footer">
+        <p><a href="Enzo-Borjas-CV.pdf" download>Download CV (PDF)</a></p>
+        <p>&copy; 2026 Enzo Borjas. Inspired by the <a href="https://themewagon.com/themes/meyawo-free-responsive-html5-personal-portfolio-website-template/" target="_blank" rel="nofollow noopener">Meyawo theme</a>. Special thanks to DC.</p>
     </footer>
 
-    <!-- Core -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- ApexCharts -->
-    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.41.0/dist/apexcharts.min.js"></script>
-    <!-- Theme -->
-    <script src="assets/js/main.js"></script>
-    
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            function getChartOptions(isDark) {
-                // Definir colores base
-                const colors = {
-                    text: isDark ? '#FFFFFF' : '#4A5568',
-                    grid: isDark ? 'rgba(255, 255, 255, 0.1)' : 'rgba(74, 85, 104, 0.1)',
-                    primary: '#FF521B',
-                    secondary: '#FC9E4F'
-                };
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme"><svg><use href="#i-theme"/></svg></button>
 
-                return {
-                    series: [{
-                        name: 'Manual Hours',
-                        type: 'line',
-                        data: [40, 38, 35, 28, 22, 15, 8, 5, 2, 0, 0, 0]
-                    }, {
-                        name: 'Efficiency Score',
-                        type: 'area',
-                        data: [30, 35, 40, 55, 65, 75, 85, 90, 95, 98, 99, 100]
-                    }],
-                    chart: {
-                        height: 350,
-                        type: 'line',
-                        animations: {
-                            enabled: true,
-                            easing: 'easeinout',
-                            speed: 800
-                        },
-                        toolbar: {
-                            show: false
-                        },
-                        foreColor: colors.text,
-                        background: 'transparent'
-                    },
-                    stroke: {
-                        curve: 'smooth',
-                        width: [3, 2]
-                    },
-                    fill: {
-                        type: ['solid', 'gradient'],
-                        gradient: {
-                            shadeIntensity: 0.5,
-                            opacityFrom: 0.5,
-                            opacityTo: 0.1,
-                            stops: [0, 90, 100]
-                        }
-                    },
-                    markers: {
-                        size: 6,
-                        strokeWidth: 2,
-                        hover: {
-                            size: 8
-                        },
-                        colors: [colors.primary, colors.secondary],
-                        strokeColors: colors.text
-                    },
-                    colors: [colors.primary, colors.secondary],
-                    xaxis: {
-                        categories: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-                        labels: {
-                            style: {
-                                colors: new Array(12).fill(isDark ? '#FFFFFF' : '#4A5568'),
-                                fontSize: '12px',
-                                fontWeight: '500'
-                            }
-                        },
-                        axisBorder: {
-                            show: true,
-                            color: colors.grid
-                        },
-                        axisTicks: {
-                            show: true,
-                            color: colors.grid
-                        },
-                        crosshairs: {
-                            stroke: {
-                                color: colors.text,
-                                width: 1,
-                                dashArray: 5
-                            }
-                        }
-                    },
-                    yaxis: [{
-                        title: {
-                            text: 'Manual Hours',
-                            style: {
-                                color: isDark ? '#FFFFFF' : '#4A5568',
-                                fontWeight: '500'
-                            }
-                        },
-                        labels: {
-                            style: {
-                                colors: isDark ? '#FFFFFF' : '#4A5568',
-                                fontWeight: '500'
-                            }
-                        }
-                    }, {
-                        opposite: true,
-                        title: {
-                            text: 'Efficiency Score',
-                            style: {
-                                color: isDark ? '#FFFFFF' : '#4A5568',
-                                fontWeight: '500'
-                            }
-                        },
-                        labels: {
-                            style: {
-                                colors: isDark ? '#FFFFFF' : '#4A5568',
-                                fontWeight: '500'
-                            }
-                        }
-                    }],
-                    grid: {
-                        show: true,
-                        borderColor: colors.grid,
-                        strokeDashArray: 5,
-                        position: 'back',
-                        xaxis: {
-                            lines: {
-                                show: true
-                            }
-                        },
-                        yaxis: {
-                            lines: {
-                                show: true
-                            }
-                        },
-                        padding: {
-                            top: 0,
-                            right: 0,
-                            bottom: 0,
-                            left: 0
-                        }
-                    },
-                    legend: {
-                        labels: {
-                            colors: colors.text,
-                            useSeriesColors: false
-                        }
-                    },
-                    tooltip: {
-                        theme: isDark ? 'dark' : 'light',
-                        style: {
-                            fontSize: '12px'
-                        },
-                        x: {
-                            show: true
-                        },
-                        y: {
-                            formatter: function(value) {
-                                return value.toFixed(0);
-                            }
-                        }
-                    },
-                    dataLabels: {
-                        enabled: false
-                    }
-                };
-            }
-
-            const isDark = document.body.getAttribute('data-theme') === 'dark';
-            var chart = new ApexCharts(document.querySelector("#transformationChart"), getChartOptions(isDark));
-            chart.render();
-
-            // Update chart on theme change
-            const body = document.body;
-            const observer = new MutationObserver((mutations) => {
-                mutations.forEach((mutation) => {
-                    if (mutation.attributeName === 'data-theme') {
-                        const isDark = body.getAttribute('data-theme') === 'dark';
-                        chart.updateOptions(getChartOptions(isDark));
-                    }
-                });
-            });
-
-            observer.observe(body, {
-                attributes: true
-            });
-        });
-    </script>
+    <script src="assets/js/main.js" defer></script>
 </body>
-</html> 
+</html>
